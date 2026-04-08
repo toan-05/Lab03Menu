@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Search"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/menu_grid"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Grid"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/menu_more"
+        android:title="More">
+        <menu>
+            <item
+                android:id="@+id/menu_setting"
+                android:title="Setting">
+                <menu>
+                    <item android:id="@+id/menu_add" android:title="add" />
+                    <item android:id="@+id/menu_update" android:title="update" />
+                    <item android:id="@+id/menu_delete" android:title="delete" />
+                </menu>
+            </item>
+            <item
+                android:id="@+id/menu_feedback"
+                android:title="Feedback" />
+            <item
+                android:id="@+id/menu_help"
+                android:title="Help" />
+        </menu>
+    </item>
+</menu>
